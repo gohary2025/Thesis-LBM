@@ -1,0 +1,19 @@
+\documentclass[12pt]{report}
+\usepackage{graphicx} % Required for inserting images
+
+\title{Thesis-LBM}
+\author{Mahmoud Algohary}
+\date{September 2025}
+
+\begin{document}
+
+\maketitle
+\n\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+
+
+\chapter{Introduction}
+
+\end{document}

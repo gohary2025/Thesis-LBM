@@ -1,0 +1,391 @@
+@inproceedings{Yokokawa,
+  author = {M. Yokokawa and K. Itakura and A. Uno and T. Ishihara and Y. Kaneda and ``16.4 Tflops direct numerical simulation of turbulence by a Fourier spectral method on the Earth Simulator},
+  title = {'' \textit{},
+  booktitle = {ACM/IEEE SC 2002 Conference (SC'02)}},
+  year = {20},
+  pages = {50}
+}
+
+@article{Kaneda,
+  author = {Y. Kaneda and T. Ishihara and M. Yokokawa and K. Itakura and A. Uno and ``Energy dissipation rate and energy spectrum in high resolution direct numerical simulations of turbulence in a periodic box},
+  title = {'' \textit{},
+  journal = {Phys. Fluids},
+  year = {2003},
+  volume = {15}
+}
+
+@article{Vincent,
+  author = {A. Vincent and M. Meneguzzi and ``The spatial structures and statistical properties of homogeneous turbulence},
+  title = {'' \textit{},
+  journal = {J. Fluid Mech.},
+  year = {1991},
+  volume = {225}
+}
+
+@misc{Khalil2018,
+  year = {2018},
+  pages = {le-relaxation-time}
+}
+
+@article{Aslan2,
+  author = {E. Aslan and I. Taymaz and A. C. Benim and ``Investigation of the Lattice Boltzmann SRT and MRT Stability for Lid Driven Cavity Flow},
+  title = {'' \textit{},
+  journal = {J. Mater. Mech. Manuf.},
+  year = {2014},
+  volume = {2}
+}
+
+@article{Kuang,
+  author = {M. Kuang},
+  title = {W. Yaning},
+  journal = {J. Maoqiang and L. Zhaohui},
+  year = {2023},
+  volume = {283},
+  pages = {le}
+}
+
+@article{Kupershtokh,
+  author = {A. Kupershtokh and ``New method of incorporating a body force term into the lattice Boltzmann equation},
+  title = {'' \textit{5th},
+  year = {2004}
+}
+
+@article{Mohamad,
+  author = {A. Mohamad and A. Kuzmin and ''A critical evaluation of force term in lattice Boltzmann method and natural convection problem},
+  title = {'' \textit{},
+  journal = {J. Heat and Mass Transfer},
+  year = {2010}
+}
+
+@article{waleed-1,
+  year = {2006},
+  volume = {6},
+  pages = {ic}
+}
+
+@misc{Abdelsoua2019,
+  year = {2019},
+  pages = {le-relaxation-time}
+}
+
+@article{Bellotti,
+  year = {2023},
+  volume = {57},
+  pages = {onding}
+}
+
+@article{Guo,
+  author = {Z. Guo and C. Zheng and B. Shi and ``Discrete lattice effects on the forcing term in the lattice Boltzmann method},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {2002},
+  volume = {65}
+}
+
+@article{Palmore2018,
+  journal = {J. A. Palmore Jr. and O. Desjardins},
+  year = {2018},
+  volume = {3},
+  pages = {ic}
+}
+
+@article{Hazi,
+  author = {L. Valino},
+  journal = {J. Martin},
+  year = {2010},
+  volume = {84},
+  pages = {ic}
+}
+
+@article{Schmidt2024,
+  author = {R. A. Schmidt and G. P. Bewley and ``Comparison of forcing schemes to sustain homogeneous turbulence},
+  title = {'' \textit{},
+  journal = {Phys. Fluids},
+  year = {2024},
+  volume = {36}
+}
+
+@article{Humeres-2,
+  year = {1992},
+  volume = {159},
+  pages = {450--458}
+}
+
+@article{Luo-2,
+  year = {2002},
+  volume = {61},
+  pages = {le}
+}
+
+@article{Asinari-1,
+  year = {2011},
+  volume = {369},
+  pages = {2202--2210}
+}
+
+@article{Lall,
+  author = {P. Lallemand and L.-S. Luo and M. Krafczyk and ``The lattice Boltzmann method for nearly incompressible flows},
+  title = {'' \textit{},
+  journal = {J. Comput. Phys.},
+  year = {20},
+  volume = {109713},
+  pages = {ut}
+}
+
+@article{Silva,
+  year = {2024},
+  volume = {20},
+  pages = {rogress}
+}
+
+@article{Li,
+  author = {Q. Li and P. Zhou},
+  title = {H.},
+  journal = {J. Yan},
+  year = {2016},
+  pages = {man-Enskog}
+}
+
+@article{Cate,
+  author = {A. Ten Cate},
+  title = {E. van Vliet},
+  journal = {J. Derksen and H. Van den Akker},
+  year = {2006},
+  volume = {35},
+  pages = {lication}
+}
+
+@misc{Luo-3,
+  year = {1993}
+}
+
+@article{Shan,
+  author = {X. Shan and S. Chen and ``Simulation of nonideal gases and gas-liquid phase transitions by the lattice Boltzmann equation},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {1994},
+  volume = {49},
+  pages = {2941--2948}
+}
+
+@article{Buick,
+  journal = {J. Buick and C. Greated},
+  year = {2000},
+  volume = {61}
+}
+
+@article{Waleed2022,
+  author = {W. Abdel Kareem and Z. Asker and ``Simulations of isotropic turbulence using lattice Boltzmann method with different forcing functions},
+  title = {'' \textit{},
+  journal = {J. Mod. Phys. C},
+  year = {2022},
+  volume = {33},
+  pages = {s}
+}
+
+@article{Wagner,
+  author = {A. Wagner and ''Thermodynamic consistency of liquid-gas lattice Boltzmann simulations},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {2006}
+}
+
+@article{Jiang,
+  author = {M. Jiang},
+  journal = {J. Li and Z. Liu},
+  year = {2022},
+  volume = {237},
+  pages = {le}
+}
+
+@article{Lu,
+  journal = {J. Lu},
+  year = {2022},
+  volume = {187},
+  pages = {lified}
+}
+
+@article{Waleed2024,
+  author = {W. Abdel Kareem and T. Asaad and H. Mohamed and H. Elsherbiny and Z. Askar and S. Izawa and ``Modified lattice Boltzmann model based on the system performance optimization life cycle for decaying isotropic turbulence simulations},
+  title = {'' \textit{},
+  journal = {J. Mod. Phys. C},
+  year = {2024},
+  pages = {ted}
+}
+
+@article{Bocanegra,
+  journal = {J. Bocanegra},
+  year = {2024},
+  volume = {158},
+  pages = {lied}
+}
+
+@article{Kazem,
+  year = {2023},
+  volume = {ume},
+  pages = {our}
+}
+
+@article{Waleed2022-2,
+  year = {2023},
+  volume = {23},
+  pages = {arison}
+}
+
+@misc{Suga2018,
+  year = {2018},
+  pages = {le-relaxation-time}
+}
+
+@article{Filippova1998,
+  author = {O. Filippova and D. Hänel and ''Grid refinement for lattice-BGK models},
+  title = {'' \textit{},
+  journal = {J. Comput. Phys.},
+  year = {1998},
+  pages = {ut}
+}
+
+@article{Dupuis2003,
+  author = {A. Dupuis and B. Chopard and ''Theory and applications of an alternative lattice Boltzmann grid refinement algorithm},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {2003},
+  pages = {s}
+}
+
+@article{Waleed2021,
+  author = {W. Abdel Kareem and ``A vortex identification method based on strain and enstrophy production invariants},
+  title = {'' \textit{},
+  journal = {J. Mod. Phys. C},
+  year = {2020},
+  volume = {31}
+}
+
+@article{Hunt,
+  journal = {J. Hunt},
+  year = {1988},
+  pages = {193--208}
+}
+
+@article{Albernaz,
+  author = {D. Albernaz},
+  title = {M. Do-Quang},
+  journal = {J. Hermanson and G. Amberg},
+  year = {2016},
+  volume = {28},
+  pages = {oint}
+}
+
+@article{Albernaz2,
+  author = {D. Albernaz},
+  title = {M. Do-Quang},
+  journal = {J. Hermanson and G. Amberg},
+  year = {2017},
+  volume = {820},
+  pages = {let}
+}
+
+@article{Ginzbourg,
+  author = {I. Ginzbourg and P. Adler and ``Boundary flow condition analysis for the three-dimensional lattice Boltzmann model},
+  title = {'' \textit{},
+  journal = {J. Phys. II France},
+  year = {1994},
+  volume = {4}
+}
+
+@article{Ladd,
+  author = {A. Ladd and ``Numerical simulations of particulate suspensions via a discretized Boltzmann equation. I. Theoretical foundation},
+  title = {'' \textit{},
+  journal = {J. Fluid Mech.},
+  year = {1994},
+  volume = {271}
+}
+
+@article{Giraud-1,
+  author = {L. Giraud and D. d'Humieres and P. Lallemand and ``A lattice Boltzmann model for visco-elasticity},
+  title = {'' \textit{},
+  journal = {J. Mod. Phys. C},
+  year = {1997},
+  volume = {8}
+}
+
+@article{Humeres-1,
+  author = {D. d'Humieres and M. Bouzidi and P. Lallemand and ``Thirteen-velocity three-dimensional lattice Boltzmann model},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {2001},
+  volume = {63}
+}
+
+@article{Jimenez,
+  journal = {J. Jimenez},
+  year = {1993},
+  volume = {255},
+  pages = {ic}
+}
+
+@article{Corrsin,
+  author = {G. Comte-Bellot and S. Corrsin and ``Simple Eulerian time correlation of full and narrow-band velocity field signals in grid generated isotropic turbulence},
+  title = {'' \textit{},
+  journal = {J. Fluid Mech.},
+  year = {1971},
+  volume = {48},
+  pages = {273--337}
+}
+
+@article{Ooi,
+  author = {A. Ooi},
+  journal = {J. Martin},
+  year = {1999},
+  volume = {ution},
+  pages = {ic}
+}
+
+@article{waleed-2,
+  year = {2009},
+  volume = {57},
+  pages = {ic}
+}
+
+@article{Luo-1,
+  author = {P. Lallemand and L.-S. Luo and ``Theory of the lattice Boltzmann method: dispersion and dissipation and isotropy and Galilean invariance and stability},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {2000},
+  volume = {61},
+  pages = {6546--6562}
+}
+
+@article{BGK,
+  author = {P. Bhatnagar and E. Gross and M. Krook and ``A Model for Collision Processes in Gases. I. Small Amplitude Processes in Charged and Neutral One-Component Systems},
+  title = {'' \textit{},
+  journal = {Phys. Rev},
+  year = {1954},
+  volume = {94},
+  pages = {511--525}
+}
+
+@article{Coreixas2,
+  author = {C. Coreixas and G. Wissocq},
+  title = {B. Chopard and},
+  journal = {J. Latt},
+  year = {2020},
+  volume = {378},
+  pages = {act}
+}
+
+@article{Coreixas1,
+  author = {C. Coreixas},
+  title = {B. Chopard and},
+  journal = {J. Latt},
+  year = {2019},
+  volume = {100},
+  pages = {rehensive}
+}
+
+@article{li2024stability,
+  year = {20},
+  volume = {109},
+  pages = {025304}
+}
+

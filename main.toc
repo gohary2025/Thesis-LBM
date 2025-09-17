@@ -1,0 +1,8 @@
+\xpginauxfiletrue 
+\selectlanguage *{english}
+\contentsline {section}{List of Abbreviations}{iv}{chapter*.3}%
+\contentsline {section}{List of Symbols}{v}{chapter*.3}%
+\contentsline {section}{Abstract}{vi}{chapter*.3}%
+\contentsline {section}{\textarabic {الملخّص}}{vii}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\xpginauxfilefalse 

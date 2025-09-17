@@ -1,0 +1,104 @@
+\documentclass[12pt]{report}
+% Engine: XeLaTeX
+% !TeX program = xelatex
+% Fonts (Latin + Math)
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\usepackage{unicode-math} % loads amsmath before bidi
+\setmathfont{TeX Gyre Termes Math}
+% Core layout/formatting packages BEFORE bidi/polyglossia
+\usepackage[paper=b5paper,margin=2cm,includehead,includefoot]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{caption}
+\captionsetup{
+  font={bf,normal},
+  labelfont=bf,
+  justification=justified,
+  singlelinecheck=false
+}
+
+\usepackage{chngcntr}
+\usepackage{titlesec}
+\usepackage[unicode,hidelinks]{hyperref}
+% Language support loaded AFTER the above (bidi comes with polyglossia)
+\usepackage{polyglossia}
+\setdefaultlanguage{english}
+\setotherlanguage{arabic}
+% Arabic font
+\newfontfamily\arabicfont[Script=Arabic,Scale=1.0]{Amiri}
+
+\title{Thesis-LBM}
+\author{Mahmoud Algohary}
+\date{September 2025}
+
+
+% === AUTO: college memo block ===
+
+% ==== Heading sizes to match college memo ====
+\titleformat{\chapter}{\bfseries\fontsize{18}{20}\selectfont\MakeUppercase}{\thechapter.}{6pt}{}
+\titleformat{\section}{\bfseries\fontsize{16}{18}\selectfont}{\thesection}{6pt}{}
+\titleformat{\subsection}{\bfseries\fontsize{14}{16}\selectfont}{\thesubsection}{6pt}{}
+
+
+% === AUTO: college memo block ===
+
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+\renewcommand{\figurename}{Fig.}
+\renewcommand{\tablename}{Table}
+
+\begin{document}
+
+\maketitle
+\pagenumbering{roman}
+\tableofcontents
+\listoffigures
+\listoftables
+\clearpage
+
+% ---------- Abbreviations ----------
+\section*{List of Abbreviations}
+\addcontentsline{toc}{section}{List of Abbreviations}
+\begin{tabular}{ll}
+LBM & Lattice Boltzmann Method\\
+SRT/BGK & Single-Relaxation-Time\\
+RM & Regularized-Moment\\
+HIT & Homogeneous Isotropic Turbulence\\
+GI & Galilean Invariance\\
+MLUPS & Million Lattice Updates Per Second\\
+\end{tabular}
+\clearpage
+
+% ---------- Symbols ----------
+\section*{List of Symbols}
+\addcontentsline{toc}{section}{List of Symbols}
+\begin{tabular}{ll}
+$\rho$ & density\\
+$u$ & velocity magnitude\\
+$E(k)$ & energy spectrum\\
+$R_\lambda$ & Taylor-scale Reynolds number\\
+$k_{\max}\eta$ & resolution metric\\
+\end{tabular}
+\clearpage
+
+% ---------- Abstracts ----------
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}
+% 150--200 words here…
+\clearpage
+
+\section*{\textarabic{الملخّص}}
+\addcontentsline{toc}{section}{\texorpdfstring{\textarabic{الملخّص}}{Arabic Abstract}}
+% \begin{Arabic} اكتب الملخص العربي (150--200 كلمة) هنا… \end{Arabic}
+\clearpage
+
+\pagenumbering{arabic}
+
+\chapter{Introduction}
+% ... محتوى الفصل ...
+
+% ---------- Bibliography ----------
+\bibliographystyle{ws-ijmpc}
+\bibliography{references}
+
+\end{document}
